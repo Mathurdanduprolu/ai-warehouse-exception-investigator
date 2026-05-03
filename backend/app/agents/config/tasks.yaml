@@ -1,0 +1,15 @@
+classify_exception:
+  description: Classify the exception, assess business impact, and define an investigation checklist.
+inventory_review:
+  description: Review inventory availability, restrictions, license plates, lots, and alternates.
+task_review:
+  description: Review task status, failures, open replenishments, and missing task dependencies.
+rule_review:
+  description: Validate applicable warehouse rules and identify allowed or disallowed actions.
+root_cause:
+  description: Determine the likely root cause using evidence from inventory, tasks, rules, and movements.
+resolution_plan:
+  description: Recommend safe corrective actions, expected impact, risk, and approval requirements.
+supervisor_summary:
+  description: Produce a supervisor-friendly summary with evidence and next steps.
+

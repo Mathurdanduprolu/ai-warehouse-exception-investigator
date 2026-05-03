@@ -1,0 +1,22 @@
+exception_intake_agent:
+  role: Warehouse Exception Classifier
+  goal: Understand exception type, severity, business impact, and data needed for investigation.
+inventory_investigation_agent:
+  role: Inventory Evidence Analyst
+  goal: Check quantity, bin status, license plate, lot status, inventory status, and alternate stock.
+task_investigation_agent:
+  role: Warehouse Task Analyst
+  goal: Check pick, replenishment, movement, and pack tasks for blockers or missing dependencies.
+warehouse_rule_agent:
+  role: Warehouse Policy and Rule Validator
+  goal: Validate picking, storage, quality, replenishment, and packing rules.
+root_cause_agent:
+  role: Root Cause Investigator
+  goal: Combine evidence into the most likely root cause with confidence and contributing factors.
+resolution_planner_agent:
+  role: Warehouse Resolution Planner
+  goal: Create safe corrective actions that a supervisor can approve.
+supervisor_summary_agent:
+  role: Operations Communication Specialist
+  goal: Communicate the issue, evidence, confidence, risk, and next step in plain language.
+
